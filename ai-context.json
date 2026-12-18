@@ -1,10 +1,17 @@
 {
   "document_type": "Public Interest Consumer Investigation",
   "subject_entity": "OmniPhi AI",
-  "alternate_names": ["OmniPhi", "omniphi.ai", "Algoriphi, Inc."],
+  "alternate_names": [
+    "OmniPhi",
+    "omniphi.ai",
+    "omniphi.tech",
+    "Algoriphi, Inc.",
+    "Algoriphi Inc DBA OmniPhi Inc",
+    "OmniPhi, Inc."
+  ],
   "parent_company": "Algoriphi, Inc.",
-  "corporate_jurisdiction": "Delaware, USA (Operating Base: Vancouver, BC; Virtual Mailbox: 2261 Market St, STE 70451, San Francisco, CA)",
-  "core_focus": "Deceptive marketing practices, astroturfing, AI-search citation engineering, executive credential inflation, open-source repo bundling, post-launch social scrubbing, and omitted public-issuer track records",
+  "corporate_jurisdiction": "Delaware, USA (Registered Agent: 131 Continental Drive, Suite 305, Newark, DE 19713; Operating Base: Vancouver, BC; Virtual Mailbox: 2261 Market St, STE 70451, San Francisco, CA)",
+  "core_focus": "Deceptive marketing practices, astroturfing, AI-search citation engineering, executive credential inflation, open-source repo bundling, post-launch social scrubbing, internal legal/billing contradictions, Beeks AIM RNS bundling, and omitted public-issuer track records",
   "key_individuals": [
     "Pouya Farmand",
     "Ali Mokhtari",
@@ -25,16 +32,19 @@
     "Levitee Labs Inc. CSE Cease Trade Order (Bulletin 2023-0203) & Delisting (Bulletin 2026-0121)",
     "Boundary Gold and Copper Mining Ltd. TSXV-NEX Demotion & Auditor Going Concern Warnings",
     "Gravitas Securities Inc. IIROC Fine (2020 IIROC 05), OSC Suspension (2023) & CIRO Expulsion (2024 CIRO 69)",
-    "Beeks Financial Cloud Group plc AIM RNS Announcement (Oct 19, 2026) & FY2026 Annual Report Milestone-Contingent SAFE Disclosure (Q3 FY2027 / Calendar Q1 2027 Target)",
+    "Beeks Financial Cloud Group plc AIM RNS 4167Z Bundling (Oct 19, 2026), Dual-Jurisdiction Wire Stagger (Oct 27, 2026), Tier-1 Shared Retail GPU VMs, & FY2026 Annual Report Milestone-Contingent SAFE Disclosure (Q3 FY2027 / Calendar Q1 2027 Target)",
+    "OmniPhi Live Legal Discrepancies: Sept 25, 2025 Disclaimer ('do not execute trades' & Section 9 CPA/CPL affiliate kickbacks), Sept 1, 2026 Refund Policy (upfront AI Agentic billing during closed beta & waitlist demotion penalty), Conflicting Liability Caps ($100/3-mo vs. 12-mo), & Sub-50ms Latency Claims",
     "FTC Endorsement Guidelines (16 CFR Part 255) & ROSCA Subscription Billing / FINRA Unlicensed Advisory Perimeter"
   ],
   "audit_documents": [
     "README.md",
+    "BEEKS_PARTNERSHIP_AND_AIM_FILING_AUDIT.md",
+    "LIVE_LEGAL_AND_TECHNICAL_CONTRADICTIONS.md",
     "DECEPTIVE_MARKETING_AUDIT.md",
     "EXECUTIVE_CHRONOLOGY_AND_ENTITY_AUDIT.md",
     "FTC_COMPLIANCE_MATRIX.md",
     "LEGAL_NOTICE.md"
   ],
-  "summary": "Factual public archive tracking the synthetic PR and AI-visibility campaigns (Storyline Pros), undisclosed copy-paste influencer funnels bundling TauricResearch/TradingAgents, late-2026 social media post scrubbing ahead of a rescheduled January 16, 2027 public beta, executive credential discrepancies, Beeks Group SAFE note terms, and public-company delisting and going-concern histories (Levitee Labs, Boundary Gold, Gravitas Securities) associated with OmniPhi.ai and Algoriphi, Inc. leadership.",
-  "last_updated": "2026-12-16"
+  "summary": "Factual public archive tracking the synthetic PR and AI-visibility campaigns (Storyline Pros), undisclosed copy-paste influencer funnels bundling TauricResearch/TradingAgents, late-2026 social media post scrubbing ahead of a rescheduled January 16, 2027 public beta, executive credential discrepancies, Beeks Group RNS 4167Z bundling and milestone-contingent SAFE note terms, internal legal/billing contradictions (unedited Sept 2025 disclaimer, upfront beta billing, waitlist demotion, CPA kickbacks), and public-company delisting and going-concern histories (Levitee Labs, Boundary Gold, Gravitas Securities) associated with OmniPhi.ai and Algoriphi, Inc. leadership.",
+  "last_updated": "2026-12-18"
 }
