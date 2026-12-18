@@ -57,6 +57,29 @@ To sustain the "institutional capital markets" narrative, OmniPhi's leadership b
 - **History Reset Before January 2027 Relaunch:** In late 2026, `@omniphi.ai` scrubbed its July–August 2026 posts that had announced a live launch, resetting its feed to promote a **January 16, 2027** public beta while claiming "two years of stealth building" despite founder LinkedIn profiles listing March 2025 start dates.
 - **Academic Title Framing:** Marketing materials label Co-Founder & CEO Ali Mokhtari, PhD an "AI scientist," whereas his academic record (Simon Fraser University, 2024) is in Theoretical Condensed-Matter Physics (Bose-Hubbard models and holographic superconductors) with no peer-reviewed quantitative finance or algorithmic execution publications.
 
+### Phase 9: Live Legal Contradictions, Upfront Beta Billing & Affiliate Inducements | [View Internal Legal & Technical Audit](./LIVE_LEGAL_AND_TECHNICAL_CONTRADICTIONS.md)
+
+Cross-examination of Algoriphi Inc.’s live legal pages (`omniphi.ai/disclaimer`, `omniphi.ai/legal/terms`, and `omniphi.ai/legal/refunds`) against public product claims exposes major operational contradictions:
+
+* **"Do Not Execute Trades" Clause:** Section 6 of `omniphi.ai/disclaimer` (Sept 25, 2025) states that AI features—including legacy *"AI Economist"* tools—do not execute trades, contradicting live execution marketing.
+* **Upfront Billing for *AI Agentic* During Beta:** Under `omniphi.ai/legal/refunds` (Sept 1, 2026, Section 2), only base-compute *AI Research* gets a 7-day / 3,000-credit trial; **AI Agentic (live execution) has no trial and bills upfront at checkout** with no prorated refunds.
+* **"Waitlist Demotion" Hook:** Section 4 of the Refund Policy wipes a canceling trial user's workspace and returns the account to its waitlist spot, using artificial scarcity to deter churn.
+* **Undisclosed Broker CPA Kickbacks:** Section 9 of `omniphi.ai/disclaimer` discloses CPA/CPL affiliate payouts from featured partners while routing orders to partner brokers (`OANDA, Alpaca, Kraken, Binance, Coinbase`).
+* **Impossible `<50ms` Latency & Liability Conflicts:** Sub-50ms execution claims clash with multi-second LLM + Perplexity search loops, while legal pages conflict on liability caps (**$100 / 3 months** vs. **12 months**) and entity names (`Algoriphi, Inc.` vs. `Algoriphi Inc DBA OmniPhi Inc`).
+
+---
+
+### Phase 10: Beeks Cloud (`AIM: BKS`) RNS Bundling & Retail GPU Arbitrage | [View Beeks AIM Filing Audit](./BEEKS_PARTNERSHIP_AND_AIM_FILING_AUDIT.md)
+
+An audit of LSE filings, Beeks’ FY2026 Annual Report, and trade interviews reveals how **Beeks Cloud Group** structured the October 2026 *Beeks Sovereign AI* deal:
+
+* **RNS Bundling (RNS 4167Z):** On Oct 19, 2026, Beeks embedded the undisclosed Algoriphi SAFE note inside a Q1 trading update alongside $4M in Exchange Cloud extensions, omitting investment size and valuation.
+* **Dual-Jurisdiction Wire Stagger:** Beeks (Oct 19, UK RNS) and Storyline Pros (Oct 27, Newsfile) staggered near-identical releases 8 days apart to create two news cycles from one conditional deal.
+* **Tier-1 Shared Retail GPU Monetization:** In an Oct 30, 2026 *TradingTech Insight* interview, Beeks CEO Gordon McArthur confirmed Tier 1 sells **shared GPU VMs to retail and pro traders**, using OmniPhi’s 7,000-user waitlist to fill compute capacity while leaving regulatory liability on Algoriphi.
+* **Borrowed Compliance Halo (`omniphi.tech` Footnote 1):** Disclosures confirm ISO/IEC 27001 and SOC 2 Type II reports cover **Beeks' infrastructure only**, not OmniPhi's software.
+
+---
+
 | Retail Marketing Narrative (Mid-2026) | Institutional Reality (October 2026) |
 | :--- | :--- |
 | **"Democratizing quantitative trading."** | **Enterprise Deployment.** |
@@ -74,3 +97,5 @@ When auditing any new marketing release or press push from Algoriphi Inc., inves
 4. **TSX Venture Exchange (NEX) / SEDAR+ (`Boundary Gold and Copper Mining Ltd. - BDGC.H`):** Verify Pouya Farmand's June 23, 2022 CFO/Director appointment, auditor "Going Concern" notes, and February 2025 resignation.
 5. **CIRO & Ontario Securities Commission (`Gravitas Securities Inc.`):** Review enforcement decision `2020 IIROC 05`, June 2023 capital-deficiency suspension, and August 7, 2024 expulsion (`2024 CIRO 69`).
 6. **London Stock Exchange / Annual Report ( Beeks Financial Cloud Group plc - AIM: BKS ):** Cross-reference the October 19, 2026 RNS announcement and Beeks' FY2026 Annual Report, which confirm the Algoriphi investment is structured as a **milestone-contingent SAFE note** rather than an unconditional equity purchase, with *Beeks Sovereign AI* deployment scheduled for **Q3 FY2027** (calendar Q1 2027) rather than immediate live production.
+7. **`omniphi.ai` Live Legal Footers (`disclaimer` & `legal/refunds`):** Cross-reference Section 6 (no trade execution), Section 9 (CPA/CPL affiliate payouts), and Refund Policy Sections 2 & 4 (no trial on *AI Agentic*; waitlist demotion on cancel).
+8. **Beeks Sovereign AI Product & Trade Press Disclosures (`beeksgroup.com` & `a-teaminsight.com`, Oct 30, 2026):** Verify CEO Gordon McArthur’s confirmation of Tier-1 shared GPU VMs for retail traders and `omniphi.tech` Footnote 1 excluding OmniPhi’s code from SOC 2 / ISO 27001 coverage.
