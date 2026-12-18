@@ -9,7 +9,7 @@ By leveraging coordinated corporate entities and high-pressure social media auto
 
 ## 🚨 The Step-by-Step Deceptive Playbook
 
-* **Phase 1: Algorithmic Search Saturation & Paid PR** | [View Full Paid PR Audit](DECEPTIVE_MARKETING_AUDIT.md)
+### Phase 1: Algorithmic Search Saturation & Paid PR** | [View Full Paid PR Audit](DECEPTIVE_MARKETING_AUDIT.md)
 
 To prevent potential investors from uncovering past regulatory failures and delisting notices, OmniPhi deployed an intentional search-satiation strategy overseen by their official media contact, Nik Vassev, via his agency **Storyline Pros**.
 
@@ -19,7 +19,7 @@ To prevent potential investors from uncovering past regulatory failures and deli
 *   **The Intent:** This tactical flood forces highly optimized, product-favorable keywords to the top of search engine results, pushing independent investigations, historical SEC/ASC filings, and actual retail complaints deep into lower search tiers where the average user will never find them.
 *   **The Factual Reality:** Investigation verifies that **100% of OmniPhi AI's media presence is paid syndication**. There is absolutely zero genuine, organic, or independent editorial coverage from technology journalists or financial analysts. 
 
-* **Phase 2: Trustpilot Astroturfing & Sentiment Manipulation** | [View FTC Violations Matrix](FTC_COMPLIANCE_MATRIX.md)
+### Phase 2: Trustpilot Astroturfing & Sentiment Manipulation** | [View FTC Violations Matrix](FTC_COMPLIANCE_MATRIX.md)
 
 Before establishing an organic, live retail user base, the platform relied on fabricated public feedback to bypass standard consumer pre-contractual diligence loops.
 
@@ -49,6 +49,14 @@ To sustain the "institutional capital markets" narrative, OmniPhi's leadership b
 * **Undisclosed Public-Company Roles:** Co-Founder Pouya Farmand previously served as CEO of **Levitee Labs Inc. (`CSE: LVT`)** (cease-traded Feb 2023; delisted Jan 2026) and CFO/Director of **Boundary Gold and Copper Mining Ltd. (`TSXV: BDGC.H`)** (NEX-demoted with auditor Going Concern warnings).
 * **Credential Math Conflict:** Despite graduating from Simon Fraser University in 2015 and working ~2 years at expelled dealer **Gravitas Securities Inc.**, biographies claim "10+ years Investment Banking experience" and escalate capital raised from **$50M** (2022) to **$700M+** (2026). See [EXECUTIVE_CHRONOLOGY_AND_ENTITY_AUDIT.md](./EXECUTIVE_CHRONOLOGY_AND_ENTITY_AUDIT.md).
 
+### Phase 7: Confirmed AI-Search Engineering Case Study & Copy-Paste Influencer Scripts
+- **PR Agency Self-Admission:** On its official website (`https://storylinepros.com`), **Storyline Pros** (co-founded by OmniPhi media contact Nik Vassev) features **OmniPhi** as a flagship Fintech case study ("Results you can check") and openly markets its commercial **AI Visibility Boost** ($5,000) service—which engineers "the lines we want AI to repeat" across ChatGPT, Google AI, Claude, and Perplexity using news distribution, citation-seeded web pages, and Reddit campaigns.
+- **Copy-Paste Creator Network & Repo Bundling:** Multiple Instagram and Facebook creator pages (including `@airesearches` and `@getintoai`) published word-for-word identical launch scripts lacking `#ad` or paid-partnership tags, pairing OmniPhi's opening hook with `"Comment TRADE"` DM traps that distributed links to the unrelated, Apache-2.0 open-source `TauricResearch/TradingAgents` GitHub repository.
+
+### Phase 8: Post-Launch Scrubbing & Academic Credential Framing
+- **History Reset Before January 2027 Relaunch:** In late 2026, `@omniphi.ai` scrubbed its July–August 2026 posts that had announced a live launch, resetting its feed to promote a **January 16, 2027** public beta while claiming "two years of stealth building" despite founder LinkedIn profiles listing March 2025 start dates.
+- **Academic Title Framing:** Marketing materials label Co-Founder & CEO Ali Mokhtari, PhD an "AI scientist," whereas his academic record (Simon Fraser University, 2024) is in Theoretical Condensed-Matter Physics (Bose-Hubbard models and holographic superconductors) with no peer-reviewed quantitative finance or algorithmic execution publications.
+
 | Retail Marketing Narrative (Mid-2026) | Institutional Reality (October 2026) |
 | :--- | :--- |
 | **"Democratizing quantitative trading."** | **Enterprise Deployment.** |
@@ -65,4 +73,4 @@ When auditing any new marketing release or press push from Algoriphi Inc., inves
 3.  **Canadian Securities Exchange (CSE):** Delisting and mandatory disclosure default logs for **Levitee Labs Inc.** to disprove marketing narratives of "highly successful, institutional algorithmic track records."
 4. **TSX Venture Exchange (NEX) / SEDAR+ (`Boundary Gold and Copper Mining Ltd. - BDGC.H`):** Verify Pouya Farmand's June 23, 2022 CFO/Director appointment, auditor "Going Concern" notes, and February 2025 resignation.
 5. **CIRO & Ontario Securities Commission (`Gravitas Securities Inc.`):** Review enforcement decision `2020 IIROC 05`, June 2023 capital-deficiency suspension, and August 7, 2024 expulsion (`2024 CIRO 69`).
-6. **London Stock Exchange (`Beeks Financial Cloud Group plc - AIM: BKS`):** Verify the October 19, 2026 RNS announcement confirming *Beeks Sovereign AI* is scheduled for **Q3 FY2027** deployment rather than immediate live production.
+6. **London Stock Exchange / Annual Report ( Beeks Financial Cloud Group plc - AIM: BKS ):** Cross-reference the October 19, 2026 RNS announcement and Beeks' FY2026 Annual Report, which confirm the Algoriphi investment is structured as a **milestone-contingent SAFE note** rather than an unconditional equity purchase, with *Beeks Sovereign AI* deployment scheduled for **Q3 FY2027** (calendar Q1 2027) rather than immediate live production.

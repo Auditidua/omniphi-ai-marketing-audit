@@ -42,6 +42,24 @@ The landing page copy pairs these legacy logos with high-pressure, FOMO-driven c
 
 ---
 
+## 🚨 Storyline Pros AI-Search Engineering & Case Study Self-Admission
+
+While OmniPhi presents its online visibility as organic market recognition, its own PR agency—**Storyline Pros** (co-founded and directed by OmniPhi media contact **Nik Vassev**)—publicly markets the exact mechanics used to engineer that footprint on `https://storylinepros.com`:
+
+* **Flagship Case Study Listing:** Storyline Pros features **OmniPhi** directly on its homepage under *"Results you can check"* (Fintech category) as proof of its commercial **AI Visibility Boost** ($5,000 one-time, 90-day package).
+* **Documented Citation-Seeding Playbook:** According to Storyline Pros' published service breakdown, the agency audits buyer prompts across **ChatGPT, Google AI, Claude, and Perplexity**, scripts *"the lines we want AI to repeat,"* publishes citation-targeted web pages, runs Reddit campaigns, and distributes announcements through paid news wires to shift LLM recommendations.
+* **Second-Wave Wire Reframing (October 27, 2026):** Eight days after Beeks Financial Cloud Group plc issued its October 19 UK RNS announcement regarding an infrastructure alliance, Algoriphi Inc. syndicated a separate North American release via Newsfile Corp / TMX Newsfile that reframed the headline around *"OmniPhi Secures Strategic Investment from Beeks Group"*—omitting that Beeks' FY2026 Annual Report classifies the instrument as a **milestone-contingent SAFE note** rather than an unconditional equity purchase.
+
+---
+
+## 🚨 Copy-Paste Creator Network, Repo-Bundling & Social Feed Reset
+
+* **Undisclosed Copy-Paste Creator Scripts:** During the July–August 2026 promotional wave, unrelated Instagram and Facebook pages (including `@airesearches` and `@getintoai`) published word-for-word identical launch captions (*"A PhD-led AI startup just gave traders what Claude Code gave developers..."*) lacking `#ad` or paid-partnership disclosures.
+* **Open-Source Repo Bundling (`TauricResearch/TradingAgents`):** Promotional posts paired OmniPhi's opening hook with `"Comment 'TRADE'"` DM traps that distributed links to `https://github.com` (an unrelated Apache-2.0 open-source framework), blurring the line between OmniPhi's closed-source beta and free academic open-source tools.
+* **Post-Launch Social Scrubbing & Goalpost Shift:** Between November and December 2026, `@omniphi.ai` wiped its summer 2026 posts—which had claimed the platform was already live—and replaced them with fresh December posts announcing **"Public beta access January 16th, 2027"**, while publicly cited waitlist claims escalated from `"6,000+"` to `"7,000"` without audited user metrics.
+
+---
+
 ## 🛠 Contributor Verification Checklist
 
 When auditing new media mentions or visual marketing pushes from OmniPhi, repository contributors must run the following search strings to verify if coverage is organic or paid:
